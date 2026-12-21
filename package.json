@@ -25,7 +25,7 @@
     "default-debug": "0.0.0",
     "resumer": "0.0.0",
     "stream-format": "0.0.3",
-    "glob": "3.2.9",
+    "glob": "14.0.6",
     "dom-classes": "0.0.0",
     "prettify-error": "0.1.x",
     "faye-websocket": "^0.7.2",
